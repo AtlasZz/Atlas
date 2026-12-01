@@ -557,7 +557,7 @@
       ],
       "createdAt": "2026-11-10T08:36:18.249Z",
       "updatedAt": "2026-11-10T08:36:18.249Z",
-      "lastAccessedAt": "2026-11-10T08:36:18.249Z",
+      "lastAccessedAt": "2026-12-01T01:28:54.682Z",
       "revision": 1,
       "contentHash": "0ff7f23a070528902eff38b9f075a63dd29da8683f3e907f7727a6755e90c467",
       "sizeBytes": 5822,
@@ -1240,6 +1240,35 @@
       "revision": 1,
       "contentHash": "87b7202d8ad27efe6de4f5ea55be4efd458b6c7d0d6c4d8b2610acdd5ddf2a40",
       "sizeBytes": 5234,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e12913ba-d58d-4909-b054-c055e49281bd",
+      "title": "「定时休眠」计划任务看似未运行：根因是系统休眠被关闭（HibernateEnabled=0）",
+      "description": "Windows 每日 23:30 的 shutdown /h 计划任务排查结论与修复步骤：任务本身运行正常且返回 0，但休眠功能未启用导致空操作；含证据链、powercfg 修复命令、4 条后续注意点与事件日志取证的限制。",
+      "status": "active",
+      "filename": "hibernateenabled-0-e12913ba.md",
+      "relativePath": "documents/active/hibernateenabled-0-e12913ba.md",
+      "sourcePaths": [
+        "ding_shi_xiu_mian.xml",
+        "admin_probe.txt",
+        "power_probe.txt",
+        "schtasks_probe.txt",
+        "tasks_dump.txt",
+        "probe_tasks.ps1",
+        "probe_name.ps1",
+        "probe_power.ps1",
+        "probe_admin.ps1"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-25a4ac5d-e4ca-4451-a8a9-7a2170ba89a7"
+      ],
+      "createdAt": "2026-12-01T01:08:27.815Z",
+      "updatedAt": "2026-12-01T01:08:27.815Z",
+      "lastAccessedAt": "2026-12-01T01:28:54.682Z",
+      "revision": 1,
+      "contentHash": "02ffa4fb07679cdbd991085817cef02006d5dc93e8d9aafb2475285e62a0e076",
+      "sizeBytes": 5174,
       "memoryBodyIds": []
     }
   ]
