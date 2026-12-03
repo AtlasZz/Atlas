@@ -62,18 +62,6 @@
       }
     },
     {
-      "content": "DSH 技能无法由模型加载有两个独立原因（都无报错）：① frontmatter 的 name 必须匹配 /^[a-z0-9]+(?:-[a-z0-9]+)*$/；② frontmatter 若写 `disable-model-invocation: true`，DSH 解析器会令 modelInvocable=false——技能仍出现在用户 `/` 菜单但不在模型清单里，skill 工具返回 \"not available for model invocation\"。MinerU 技能（市场导入，原名 \"MinerU Document Extractor\"）两条都中，已改为 name: mineru-document-extractor 并删掉 disable-model-invocation 行；目录仍是 ~/.dsh/skills/miner-u-document-extractor，改完保存即热加载生效。注意 skills-manager 无该技能管理记录，重装不覆盖，但重新从市场导入会再次覆写坏掉（需重做这两处）。改 ~/.dsh 需 danger-full-access。",
-      "target": "memory",
-      "importance": "critical",
-      "created_at": "2026-11-17T02:38:42.374Z",
-      "updated_at": "2026-11-18T08:38:16.343Z",
-      "origin": {
-        "machine": "c6567d91-6aa9-4134-b32b-0371372c456d",
-        "label": "ZY-LENOVO",
-        "at": "2026-11-17T02:38:42.374Z"
-      }
-    },
-    {
       "content": "mineru-open-api v0.5.9 已全局安装在本机（C:\\Users\\ZY-WORK\\AppData\\Roaming\\npm\\mineru-open-api.cmd，已在 PATH）。flash-extract 免 token；MINERU_TOKEN 已配置到 C:\\Users\\ZY-WORK\\.mineru\\config.yaml（token source: config），extract 精度模式实测跑通（13 页 PDF → md + images 正常，--model vlm 可用，支持 md/html/latex/docx/json、--ocr --pages 批量）。注意 `auth --verify` 只校验格式，真实验证必须跑一次 extract；写 ~/.mineru 需 danger-full-access。",
       "target": "memory",
       "importance": "normal",
@@ -110,6 +98,18 @@
       }
     },
     {
+      "content": "DSH 技能无法由模型加载有两个独立原因（都无报错）：① frontmatter 的 name 必须匹配 /^[a-z0-9]+(?:-[a-z0-9]+)*$/；② frontmatter 若写 `disable-model-invocation: true`，DSH 解析器会令 modelInvocable=false——技能仍出现在用户 `/` 菜单但不在模型清单里，skill 工具返回 \"not available for model invocation\"。MinerU 技能（市场导入，原名 \"MinerU Document Extractor\"）两条都中，已改为 name: mineru-document-extractor 并删掉 disable-model-invocation 行；目录仍是 ~/.dsh/skills/miner-u-document-extractor，改完保存即热加载生效。注意 skills-manager 无该技能管理记录，重装不覆盖，但重新从市场导入会再次覆写坏掉（需重做这两处）。改 ~/.dsh 需 danger-full-access。",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2026-11-17T02:38:42.374Z",
+      "updated_at": "2026-11-18T08:38:16.343Z",
+      "origin": {
+        "machine": "c6567d91-6aa9-4134-b32b-0371372c456d",
+        "label": "ZY-LENOVO",
+        "at": "2026-11-17T02:38:42.374Z"
+      }
+    },
+    {
       "content": "DSH 桌面 profile（~/.dsh/profiles/desktop）中 dsh-prompt-forge 与内置实验插件 @deepseek-ai/dsh-experimental-client-ui-voice-input 争夺 conversation.input.activity（single 单座位槽位），两者都不写 priority 默认 0，同优先级注册会直接抛错而非覆盖。用户选择保留 prompt-forge（✨ 按钮 / Ctrl+Alt+E），已在 cordis.patch.yml 末尾加 `- id: ui-voice-input` + `name: @deepseek-ai/dsh-experimental-client-ui-voice-input` + `disabled: true`；语音转写后端 speech-to-text / speech-to-text-sensevoice / api-speech-to-text 仍保持启用。恢复语音输入只需删掉该条目或改 disabled: false。",
       "target": "memory",
       "importance": "normal",
@@ -143,6 +143,18 @@
         "machine": "344f1caa-c991-4e7f-b271-d235a8a56dc6",
         "label": "ZY-HOME",
         "at": "2026-11-29T01:19:30.706Z"
+      }
+    },
+    {
+      "content": "DSH 桌面端报「新建会话失败：agent-preset/not-found: Unknown agent preset: X」时，根因是 ~/.dsh/profiles/desktop/cordis.patch.yml 里 agent-preset-registry 的 config.selectedDefault 指向了不存在的预设（defaultId = selectedDefault ?? default，不做校验）。当前发行版只内置 4 个预设：standard / cordis / minimal / ptc（见 app.asar 内 @deepseek-ai/dsh-web-app/presets/*.patch.yml）。修复：删掉 selectedDefault 行（回落到 default: standard）或改成现有 id，然后重启 DSH 让后端重载 profile；也可在设置里重选预设（走 settings.update 即时生效）。该字段由 settings 服务按内存值回写 patch，插件市场操作重写 patch（如 2026-12-03 09:20）会丢自定义 preset 声明但留下 selectedDefault，导致此故障。",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2026-12-03T01:36:37.883Z",
+      "updated_at": "2026-12-03T01:36:37.883Z",
+      "origin": {
+        "machine": "c6567d91-6aa9-4134-b32b-0371372c456d",
+        "label": "ZY-LENOVO",
+        "at": "2026-12-03T01:36:37.883Z"
       }
     }
   ]
