@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-17T06:11:07.572Z",
+  "exportedAt": "2026-12-17T07:11:26.082Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.59"
+    "pluginVersion": "0.5.70"
   },
   "components": [
     "runtime",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-17T06:11:07.572Z",
+    "pushedAt": "2026-12-17T07:11:26.082Z",
     "machine": {
       "id": "c6567d91-6aa9-4134-b32b-0371372c456d",
       "label": "ZY-LENOVO",
