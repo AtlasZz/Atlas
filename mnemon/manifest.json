@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-19T02:45:48.480Z",
+  "exportedAt": "2026-12-21T03:47:02.891Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.71"
+    "pluginVersion": "0.5.70"
   },
   "components": [
     "runtime",
@@ -21,9 +21,9 @@
     },
     {
       "component": "documents",
-      "files": 64,
-      "bytes": 447863,
-      "items": 63
+      "files": 67,
+      "bytes": 463517,
+      "items": 66
     },
     {
       "component": "memory-spaces",
@@ -36,11 +36,11 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-19T02:45:48.480Z",
+    "pushedAt": "2026-12-21T03:47:02.891Z",
     "machine": {
-      "id": "344f1caa-c991-4e7f-b271-d235a8a56dc6",
-      "label": "ZY-HOME",
-      "createdAt": "2026-11-08T12:21:15.545Z"
+      "id": "c6567d91-6aa9-4134-b32b-0371372c456d",
+      "label": "ZY-LENOVO",
+      "createdAt": "2026-11-09T06:54:51.839Z"
     },
     "tombstones": [
       {
