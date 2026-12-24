@@ -1405,7 +1405,7 @@
       ],
       "createdAt": "2026-12-18T03:13:06.920Z",
       "updatedAt": "2026-12-18T03:13:06.920Z",
-      "lastAccessedAt": "2026-12-24T03:19:31.812Z",
+      "lastAccessedAt": "2026-12-24T05:30:47.851Z",
       "revision": 1,
       "contentHash": "22e8a5507c50af3b2d5e678c15a0a66e879c7ce2dc1f16d0922ff2b498b4dfad",
       "sizeBytes": 4552,
@@ -1452,7 +1452,7 @@
       ],
       "createdAt": "2026-12-24T03:19:50.864Z",
       "updatedAt": "2026-12-24T03:19:50.864Z",
-      "lastAccessedAt": "2026-12-24T04:43:42.749Z",
+      "lastAccessedAt": "2026-12-24T05:59:20.909Z",
       "revision": 1,
       "contentHash": "cd5e11850a0de1374c67d91690959af6cb4e1053b3a4d7ba3faf3473de83c62a",
       "sizeBytes": 5741,
@@ -1478,7 +1478,7 @@
       ],
       "createdAt": "2026-12-24T04:02:59.117Z",
       "updatedAt": "2026-12-24T04:02:59.117Z",
-      "lastAccessedAt": "2026-12-24T04:43:42.749Z",
+      "lastAccessedAt": "2026-12-24T05:59:20.909Z",
       "revision": 1,
       "contentHash": "62394c1353659397b9a8edf172efc4302abc3ba4c9a0471ce683851704fbce03",
       "sizeBytes": 4237,
@@ -1510,10 +1510,66 @@
       ],
       "createdAt": "2026-12-24T04:43:55.000Z",
       "updatedAt": "2026-12-24T04:43:55.000Z",
-      "lastAccessedAt": "2026-12-24T04:43:55.000Z",
+      "lastAccessedAt": "2026-12-24T05:59:20.909Z",
       "revision": 1,
       "contentHash": "119b7d69eed5ebd3f24ce9f06a57ef5c8094329c98f759cc50ee86168a76543c",
       "sizeBytes": 5489,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "05944f2c-e2a6-470f-9b9c-c2a70b528270",
+      "title": "绯色密档「提示词工坊」改为固定模板管理：用户纠正与重做边界",
+      "description": "记录用户对 v1.3.0 运行时采样编辑器的纠正：只编辑各自插件的固定默认模板，动态数据仅说明调用接口，且两端严格隔离。",
+      "status": "active",
+      "filename": "document-05944f2c.md",
+      "relativePath": "documents/active/document-05944f2c.md",
+      "sourcePaths": [
+        "plugin-sync/prompt_core.js",
+        "plugin-sync/prompt_ui.js",
+        "plugin-sync/vault_runtime.js",
+        "plugin-sync/build_enhanced_plugins.js",
+        "使用说明-绯色密档.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-705309cb-d4c7-433c-8750-6ce2c5e58501"
+      ],
+      "createdAt": "2026-12-24T05:30:57.333Z",
+      "updatedAt": "2026-12-24T05:30:57.333Z",
+      "lastAccessedAt": "2026-12-24T05:59:20.909Z",
+      "revision": 1,
+      "contentHash": "82d560f5ffd2d7495a34199ba3032acb07fbfec3777335a3a2310b586ee414ee",
+      "sizeBytes": 3358,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "71814a8f-d4a6-42b3-99f9-d21039a7157d",
+      "title": "绯色密档 v1.4.0 静态提示词工坊：实现、验证与交付边界",
+      "description": "v1.4.0 静态模板注册、只读动态插槽、两端隔离与本地覆盖语义，以及 447 项最终载荷和验证范围。",
+      "status": "active",
+      "filename": "v1-4-0-71814a8f.md",
+      "relativePath": "documents/active/v1-4-0-71814a8f.md",
+      "sourcePaths": [
+        "plugin-sync/prompt_core.js",
+        "plugin-sync/prompt_ui.js",
+        "plugin-sync/vault_core.js",
+        "plugin-sync/vault_runtime.js",
+        "plugin-sync/test_prompt_ui.js",
+        "plugin-sync/test_vault_runtime.js",
+        "plugin-sync/make_prompt_preview.js",
+        "plugin-sync/verify_v14_release.js",
+        "使用说明-绯色密档.md",
+        "酒馆助手脚本-统一状态栏-NSFW绯色密档版.json",
+        "酒馆助手脚本-瑟瑟小手机-NSFW绯色密档版.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d46e9c85-6571-41a0-aff9-42b36d4c0d3f"
+      ],
+      "createdAt": "2026-12-24T05:59:41.020Z",
+      "updatedAt": "2026-12-24T05:59:41.020Z",
+      "lastAccessedAt": "2026-12-24T05:59:41.020Z",
+      "revision": 1,
+      "contentHash": "c06e72990d7d858632227cd3d9b8febd5e7e1b60d571e9117444f8f9d36349b9",
+      "sizeBytes": 4991,
       "memoryBodyIds": []
     }
   ]
