@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "5f7215001d563b1e7318b2d12c4a0d5ac1e182c82d5472234ba70b30a93b4600",
     "payload/runtime/USER.md": "7331df8c07da69c2514bc82273f1e4e2fa47372474c9025c96074f8efd4ac2b2",
     "payload/runtime/MEMORY.md": "406fc3bd297e229303b5e599bf9ece5df23dab7f3a5e1381e40020a780453c93",
-    "payload/documents/index.json": "b80bdd1c0548ba00dc63273d9dd95518b9363473b6c809e99daed22900c5fd18",
+    "payload/documents/index.json": "63a9dc9f6d6deeb108117ef65520dec685e9b0b29ca478d8eb7625c0b4e6e2dd",
     "payload/documents/active/dsh-mnemon-openviking-dsh-23a04d2a.md": "41cf54010ac32ea524e29428d117c784287014647cae21a55f2d8a1ade081f73",
     "payload/documents/active/pptx-markdown-tools-pptx2md-py-fd509833.md": "b595b0bde3a4aab39253a67f90ff64882ef3770884ea5ffac8161801810c777c",
     "payload/documents/active/pptx-8-d5fe1cd2.md": "7a104a139762d92c42331ce970344707b81efd83637ed8ec7e2c3c4869d78993",
@@ -71,6 +71,8 @@
     "payload/documents/active/nsfw-54bdee85.md": "cfd56968ddb579c205d8ad67bee98997868586b217ffd3d61a89584bed7d7210",
     "payload/documents/active/nsfw-v2-v2-v1-ac26e29e.md": "3023b4a7f874e7e840214fc5b5fe8eedda33c618c187060573a47ea07d17564b",
     "payload/documents/active/dsh-console-hm-0-8-6-pnpm-minimumreleaseage-2026-a06bc4b1.md": "5d787cfce568738244da94c73100d89fd5483a89dbba558d4ae3e1bb44e27f53",
+    "payload/documents/active/1-1-0-b70ddba2.md": "67959d7ef7506d7fb427c8e8a7190b254b7b39bcdc1d3cd92f7efa2bbb1b0b58",
+    "payload/documents/active/1-2-0-a8e16f61.md": "f2d2ab3a95ad6496d73c6f2077b2209d37bb3e8f8cc07e005c37c64cd665b77b",
     "payload/data/.dsh-memory-bodies.json": "dc6020b75bab2ed6109193aea9c3427c22d9d2b6edd223c4c8c6cd87ad0c67dd"
   }
 }

@@ -941,7 +941,7 @@
       ],
       "createdAt": "2026-11-17T08:00:18.539Z",
       "updatedAt": "2026-11-17T08:00:18.539Z",
-      "lastAccessedAt": "2026-11-17T08:00:18.539Z",
+      "lastAccessedAt": "2026-12-24T03:19:31.812Z",
       "revision": 1,
       "contentHash": "f2ffdee174aae074bc3b9fc60b18d39ac7d3bd94133fb2fdf5a019fb1c3e13cd",
       "sizeBytes": 7532,
@@ -1363,7 +1363,7 @@
       ],
       "createdAt": "2026-12-18T02:40:15.408Z",
       "updatedAt": "2026-12-18T02:40:15.408Z",
-      "lastAccessedAt": "2026-12-18T03:13:00.418Z",
+      "lastAccessedAt": "2026-12-24T03:19:31.812Z",
       "revision": 1,
       "contentHash": "2bc1b954bc1b4b8630d1b26fcf8cca21db8c1b7af0cb5df9a5036b532f261516",
       "sizeBytes": 4510,
@@ -1386,7 +1386,7 @@
       ],
       "createdAt": "2026-12-18T03:06:55.156Z",
       "updatedAt": "2026-12-18T03:06:55.156Z",
-      "lastAccessedAt": "2026-12-18T03:13:00.418Z",
+      "lastAccessedAt": "2026-12-24T03:19:31.812Z",
       "revision": 1,
       "contentHash": "f0d93764200d65645965e34213c6aba2c913c69e8bdf3a4f6debfb51b8119ffb",
       "sizeBytes": 3540,
@@ -1405,7 +1405,7 @@
       ],
       "createdAt": "2026-12-18T03:13:06.920Z",
       "updatedAt": "2026-12-18T03:13:06.920Z",
-      "lastAccessedAt": "2026-12-18T03:13:06.920Z",
+      "lastAccessedAt": "2026-12-24T03:19:31.812Z",
       "revision": 1,
       "contentHash": "22e8a5507c50af3b2d5e678c15a0a66e879c7ce2dc1f16d0922ff2b498b4dfad",
       "sizeBytes": 4552,
@@ -1428,6 +1428,60 @@
       "revision": 1,
       "contentHash": "adcae146a93221be27372d3a7ff3ffee35a56db80a40f8e2c26c31ce55c911f1",
       "sizeBytes": 3443,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b70ddba2-7cc9-4325-b45c-830bcc3399e7",
+      "title": "双酒馆助手插件「绯色密档」1.1.0 实现与验证记录",
+      "description": "将 NSFW 强化台账接入统一状态栏与瑟瑟小手机：交付物、共享核心与运行时架构、提示词接线、验证结果及未覆盖范围。",
+      "status": "active",
+      "filename": "1-1-0-b70ddba2.md",
+      "relativePath": "documents/active/1-1-0-b70ddba2.md",
+      "sourcePaths": [
+        "plugin-sync/vault_core.js",
+        "plugin-sync/vault_runtime.js",
+        "plugin-sync/build_enhanced_plugins.js",
+        "plugin-sync/test_vault_core.js",
+        "使用说明-绯色密档.md",
+        "酒馆助手脚本-统一状态栏-NSFW绯色密档版.json",
+        "酒馆助手脚本-瑟瑟小手机-NSFW绯色密档版.json",
+        "plugin-sync/build/panel-preview.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-f899f176-7776-4f93-82e2-0a93a21ca93c"
+      ],
+      "createdAt": "2026-12-24T03:19:50.864Z",
+      "updatedAt": "2026-12-24T03:19:50.864Z",
+      "lastAccessedAt": "2026-12-24T04:02:50.122Z",
+      "revision": 1,
+      "contentHash": "cd5e11850a0de1374c67d91690959af6cb4e1053b3a4d7ba3faf3473de83c62a",
+      "sizeBytes": 5741,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a8e16f61-0530-4090-8bb2-fdeb5bd49f67",
+      "title": "双酒馆助手插件「绯色密档」1.2.0 常驻入口与抽屉修复记录",
+      "description": "绯色密档 v1.2.0 的可见性故障、左缘常驻入口与自适应重挂方案、交付物及模拟验证边界。",
+      "status": "active",
+      "filename": "1-2-0-a8e16f61.md",
+      "relativePath": "documents/active/1-2-0-a8e16f61.md",
+      "sourcePaths": [
+        "plugin-sync/make_dock_preview.js",
+        "使用说明-绯色密档.md",
+        "酒馆助手脚本-统一状态栏-NSFW绯色密档版.json",
+        "酒馆助手脚本-瑟瑟小手机-NSFW绯色密档版.json",
+        "plugin-sync/build/dock-closed-preview.png",
+        "plugin-sync/build/dock-open-preview.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-6c26fbdf-63c9-4e34-8c7f-a15a52084e6c"
+      ],
+      "createdAt": "2026-12-24T04:02:59.117Z",
+      "updatedAt": "2026-12-24T04:02:59.117Z",
+      "lastAccessedAt": "2026-12-24T04:02:59.117Z",
+      "revision": 1,
+      "contentHash": "62394c1353659397b9a8edf172efc4302abc3ba4c9a0471ce683851704fbce03",
+      "sizeBytes": 4237,
       "memoryBodyIds": []
     }
   ]
