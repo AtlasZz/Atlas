@@ -1890,6 +1890,35 @@
       "contentHash": "abec322de880db893a92746a4191905060e6efce581c54423ac43667f5fb85cd",
       "sizeBytes": 7022,
       "memoryBodyIds": []
+    },
+    {
+      "id": "fbdee296-698f-475f-bd5f-bcc405aa16af",
+      "title": "小手机工坊入口修复：绯色密档 v1.4.6 与原版提示词工坊移植 v1.0.1（2026-12-25）",
+      "description": "记录小手机提示词工坊入口在自建 Shadow Root 与多次重绘下丢失的根因、动态根与观察重绘修复、两条产品线的版本/哈希/归档及离线验证边界。",
+      "status": "active",
+      "filename": "v1-4-6-v1-0-1-2026-12-25-fbdee296.md",
+      "relativePath": "documents/active/v1-4-6-v1-0-1-2026-12-25-fbdee296.md",
+      "sourcePaths": [
+        "plugin-sync/prompt_port_runtime.js",
+        "plugin-sync/vault_runtime.js",
+        "plugin-sync/test_prompt_port_phone_recovery.js",
+        "plugin-sync/test_phone_entry_recovery.js",
+        "plugin-sync/archive-docs/更新说明-v1.4.6.md",
+        "plugin-sync/archive-docs/更新说明-原版移植-v1.0.1.md",
+        "使用说明-绯色密档.md",
+        "使用说明-原版提示词工坊移植版.md",
+        "插件版本库/版本索引.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-05d406ce-2f39-4e36-aadf-3fd9efb958bc"
+      ],
+      "createdAt": "2026-12-25T13:13:05.963Z",
+      "updatedAt": "2026-12-25T13:13:05.963Z",
+      "lastAccessedAt": "2026-12-25T13:13:05.963Z",
+      "revision": 1,
+      "contentHash": "d3803b56dedd5feb13f9d4227cbf9b07480ac36df3ffa70ba4da4185c461e4b2",
+      "sizeBytes": 5889,
+      "memoryBodyIds": []
     }
   ]
 }
