@@ -2,7 +2,7 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-25T02:08:18.270Z",
+  "exportedAt": "2026-12-25T05:08:33.009Z",
   "source": {
     "plugin": "dsh-mnemon",
     "pluginVersion": "0.5.72"
@@ -21,9 +21,9 @@
     },
     {
       "component": "documents",
-      "files": 77,
-      "bytes": 527459,
-      "items": 76
+      "files": 79,
+      "bytes": 540868,
+      "items": 78
     },
     {
       "component": "memory-spaces",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-25T02:08:18.270Z",
+    "pushedAt": "2026-12-25T05:08:33.009Z",
     "machine": {
       "id": "c6567d91-6aa9-4134-b32b-0371372c456d",
       "label": "ZY-LENOVO",

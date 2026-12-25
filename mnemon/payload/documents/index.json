@@ -1510,7 +1510,7 @@
       ],
       "createdAt": "2026-12-24T04:43:55.000Z",
       "updatedAt": "2026-12-24T04:43:55.000Z",
-      "lastAccessedAt": "2026-12-24T13:26:40.662Z",
+      "lastAccessedAt": "2026-12-25T04:59:17.786Z",
       "revision": 1,
       "contentHash": "119b7d69eed5ebd3f24ce9f06a57ef5c8094329c98f759cc50ee86168a76543c",
       "sizeBytes": 5489,
@@ -1535,7 +1535,7 @@
       ],
       "createdAt": "2026-12-24T05:30:57.333Z",
       "updatedAt": "2026-12-24T05:30:57.333Z",
-      "lastAccessedAt": "2026-12-24T13:26:40.662Z",
+      "lastAccessedAt": "2026-12-25T04:13:21.080Z",
       "revision": 1,
       "contentHash": "82d560f5ffd2d7495a34199ba3032acb07fbfec3777335a3a2310b586ee414ee",
       "sizeBytes": 3358,
@@ -1566,7 +1566,7 @@
       ],
       "createdAt": "2026-12-24T05:59:41.020Z",
       "updatedAt": "2026-12-24T05:59:41.020Z",
-      "lastAccessedAt": "2026-12-24T13:26:40.662Z",
+      "lastAccessedAt": "2026-12-25T04:59:17.786Z",
       "revision": 1,
       "contentHash": "c06e72990d7d858632227cd3d9b8febd5e7e1b60d571e9117444f8f9d36349b9",
       "sizeBytes": 4991,
@@ -1703,10 +1703,60 @@
       ],
       "createdAt": "2026-12-24T13:27:00.108Z",
       "updatedAt": "2026-12-24T13:27:00.108Z",
-      "lastAccessedAt": "2026-12-24T13:27:00.108Z",
+      "lastAccessedAt": "2026-12-25T04:59:17.786Z",
       "revision": 1,
       "contentHash": "7d48980933031c82db9f4c5551385d9053520e807a7ed161ee1d0bffc02cbeae",
       "sizeBytes": 4868,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ae704718-7bc6-45ef-9d40-f252e9b73840",
+      "title": "提示词工坊再次重做：用户目标、架构提案与待确认问题",
+      "description": "记录 2026-12-25 用户否定 v1.4.4 静态目录式工坊、提出按真实功能和运行输入重构的目标，以及 assistant 的待确认架构方案。",
+      "status": "active",
+      "filename": "document-ae704718.md",
+      "relativePath": "documents/active/document-ae704718.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-234b1e06-bb35-4c17-b9dc-c48488fef984"
+      ],
+      "createdAt": "2026-12-25T04:13:33.013Z",
+      "updatedAt": "2026-12-25T04:13:33.013Z",
+      "lastAccessedAt": "2026-12-25T04:59:17.786Z",
+      "revision": 1,
+      "contentHash": "d4108e3b0c016aeff98fc162b40aea0f4cb3a60c9ae41fd53bcfcf16864106ff",
+      "sizeBytes": 5514,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0aae1f50-11b9-4518-bf9d-72a46dd031d8",
+      "title": "绯色密档 v1.5.0：瑟瑟小手机微信提示词工坊",
+      "description": "2026-12-25 小手机 v1.5.0 的微信提示词工坊：最小接线架构、存储与兼容边界、运行能力、交付归档及验证证据。",
+      "status": "active",
+      "filename": "v1-5-0-0aae1f50.md",
+      "relativePath": "documents/active/v1-5-0-0aae1f50.md",
+      "sourcePaths": [
+        "plugin-sync/prompt_wechat_core.js",
+        "plugin-sync/prompt_ui.js",
+        "plugin-sync/make_wechat_catalog.js",
+        "plugin-sync/make_wechat_preview.js",
+        "plugin-sync/build_phone_v150.js",
+        "plugin-sync/verify_phone_v150.js",
+        "plugin-sync/assemble_archive.js",
+        "plugin-sync/verify_archive.js",
+        "plugin-sync/test_wechat_core.js",
+        "plugin-sync/test_wechat_ui.js",
+        "使用说明-绯色密档.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-0597ed8d-aed1-4e40-9fb4-80e6eb3b2c65"
+      ],
+      "createdAt": "2026-12-25T04:59:38.607Z",
+      "updatedAt": "2026-12-25T04:59:38.607Z",
+      "lastAccessedAt": "2026-12-25T04:59:38.607Z",
+      "revision": 1,
+      "contentHash": "1658acc7e5b5b4d83b410fadc9f400b94630bc29a1ec9671d526e54c4845ef61",
+      "sizeBytes": 5653,
       "memoryBodyIds": []
     }
   ]
