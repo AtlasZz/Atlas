@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-25T14:53:51.162Z",
+  "exportedAt": "2026-12-25T23:08:26.369Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.72"
+    "pluginVersion": "0.5.71"
   },
   "components": [
     "runtime",
@@ -36,11 +36,11 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-25T14:53:51.162Z",
+    "pushedAt": "2026-12-25T23:08:26.369Z",
     "machine": {
-      "id": "c6567d91-6aa9-4134-b32b-0371372c456d",
-      "label": "ZY-LENOVO",
-      "createdAt": "2026-11-09T06:54:51.839Z"
+      "id": "344f1caa-c991-4e7f-b271-d235a8a56dc6",
+      "label": "ZY-HOME",
+      "createdAt": "2026-11-08T12:21:15.545Z"
     },
     "tombstones": [
       {
