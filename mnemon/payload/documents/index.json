@@ -1597,7 +1597,7 @@
       ],
       "createdAt": "2026-12-24T06:17:29.030Z",
       "updatedAt": "2026-12-24T06:17:29.030Z",
-      "lastAccessedAt": "2026-12-24T11:56:15.308Z",
+      "lastAccessedAt": "2026-12-25T10:36:14.825Z",
       "revision": 1,
       "contentHash": "a15d184f7cb79f17407219e0f9f92535aca3b75401bdd9f702781b919deaf191",
       "sizeBytes": 5728,
@@ -1703,7 +1703,7 @@
       ],
       "createdAt": "2026-12-24T13:27:00.108Z",
       "updatedAt": "2026-12-24T13:27:00.108Z",
-      "lastAccessedAt": "2026-12-25T08:25:38.822Z",
+      "lastAccessedAt": "2026-12-25T10:36:14.825Z",
       "revision": 1,
       "contentHash": "7d48980933031c82db9f4c5551385d9053520e807a7ed161ee1d0bffc02cbeae",
       "sizeBytes": 4868,
@@ -1753,7 +1753,7 @@
       ],
       "createdAt": "2026-12-25T04:59:38.607Z",
       "updatedAt": "2026-12-25T04:59:38.607Z",
-      "lastAccessedAt": "2026-12-25T08:25:38.822Z",
+      "lastAccessedAt": "2026-12-25T10:36:14.825Z",
       "revision": 1,
       "contentHash": "1658acc7e5b5b4d83b410fadc9f400b94630bc29a1ec9671d526e54c4845ef61",
       "sizeBytes": 5653,
@@ -1833,10 +1833,34 @@
       ],
       "createdAt": "2026-12-25T08:26:17.426Z",
       "updatedAt": "2026-12-25T08:26:17.426Z",
-      "lastAccessedAt": "2026-12-25T08:26:17.426Z",
+      "lastAccessedAt": "2026-12-25T10:36:14.825Z",
       "revision": 1,
       "contentHash": "020a7813fff490f9b6cbca97de05496f0a8d00674eacc2d7c67a919ce2a4bb8f",
       "sizeBytes": 7157,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1a94a531-2a03-445d-82da-901efc1d64cc",
+      "title": "绯色密档双插件 v1.4.5：宿主展开双视图与只读回放发布记录（2026-12-25）",
+      "description": "2026-12-25 18:34 双插件 v1.4.5：保留插件请求只读回放，新增宿主展开后最终消息视图、FIFO 关联与未覆盖边界、交付哈希及归档验证证据。",
+      "status": "active",
+      "filename": "v1-4-5-2026-12-25-1a94a531.md",
+      "relativePath": "documents/active/v1-4-5-2026-12-25-1a94a531.md",
+      "sourcePaths": [
+        "使用说明-绯色密档.md",
+        "plugin-sync/archive-docs/更新说明-v1.4.5.md",
+        "插件版本库/版本索引.md",
+        "插件版本库/2026-12-25_1834_双插件-v1.4.5-宿主展开双视图/SHA256SUMS.txt"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-6a517e38-7572-4869-a78d-33f7d8c047e3"
+      ],
+      "createdAt": "2026-12-25T10:36:26.186Z",
+      "updatedAt": "2026-12-25T10:36:26.186Z",
+      "lastAccessedAt": "2026-12-25T10:36:26.186Z",
+      "revision": 1,
+      "contentHash": "8f0fa45956146d0681c5a1b6151985913c7833b7f066c5be4ba013047da664bd",
+      "sizeBytes": 4877,
       "memoryBodyIds": []
     }
   ]
