@@ -156,6 +156,18 @@
         "label": "ZY-LENOVO",
         "at": "2026-12-03T01:36:37.883Z"
       }
+    },
+    {
+      "content": "插件每次更新须新建日期子文件夹归档，文件用名称+版本号，并附更新说明与使用说明。",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2026-12-24T10:59:44.001Z",
+      "updated_at": "2026-12-24T10:59:44.001Z",
+      "origin": {
+        "machine": "c6567d91-6aa9-4134-b32b-0371372c456d",
+        "label": "ZY-LENOVO",
+        "at": "2026-12-24T10:59:44.001Z"
+      }
     }
   ]
 }

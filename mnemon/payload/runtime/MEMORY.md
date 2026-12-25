@@ -17,3 +17,5 @@ DSH 桌面 profile（~/.dsh/profiles/desktop）中 dsh-prompt-forge 与内置实
 用户机器曾出现《重生2我独自逆袭》（AppID 3816120，BuildID 26832099）启动后加载页闪退：根因是 C:\Program Files (x86)\Steam\steam.cfg 内含 BootStrapperInhibitAll=Enable，长期封锁 Steam 客户端更新（客户端停在 2026-05-20 版 09.75.83.25、steamwebhelper 崩溃循环、Steam\dumps\ 有周期 assert 转储），游戏日志报 `SteamSdk初始化失败` 后存档并 exit code 0。2026-11-29 移除 steam.cfg 并更新客户端后解决。以后遇 Steamworks 游戏“Steam 初始化失败/加载页干净退出”，先查 steam.cfg 与客户端版本，再怀疑驱动。
 §
 DSH 桌面端报「新建会话失败：agent-preset/not-found: Unknown agent preset: X」时，根因是 ~/.dsh/profiles/desktop/cordis.patch.yml 里 agent-preset-registry 的 config.selectedDefault 指向了不存在的预设（defaultId = selectedDefault ?? default，不做校验）。当前发行版只内置 4 个预设：standard / cordis / minimal / ptc（见 app.asar 内 @deepseek-ai/dsh-web-app/presets/*.patch.yml）。修复：删掉 selectedDefault 行（回落到 default: standard）或改成现有 id，然后重启 DSH 让后端重载 profile；也可在设置里重选预设（走 settings.update 即时生效）。该字段由 settings 服务按内存值回写 patch，插件市场操作重写 patch（如 2026-12-03 09:20）会丢自定义 preset 声明但留下 selectedDefault，导致此故障。
+§
+插件每次更新须新建日期子文件夹归档，文件用名称+版本号，并附更新说明与使用说明。

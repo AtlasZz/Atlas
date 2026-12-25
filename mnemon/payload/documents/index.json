@@ -1452,7 +1452,7 @@
       ],
       "createdAt": "2026-12-24T03:19:50.864Z",
       "updatedAt": "2026-12-24T03:19:50.864Z",
-      "lastAccessedAt": "2026-12-24T05:59:20.909Z",
+      "lastAccessedAt": "2026-12-24T11:07:30.897Z",
       "revision": 1,
       "contentHash": "cd5e11850a0de1374c67d91690959af6cb4e1053b3a4d7ba3faf3473de83c62a",
       "sizeBytes": 5741,
@@ -1478,7 +1478,7 @@
       ],
       "createdAt": "2026-12-24T04:02:59.117Z",
       "updatedAt": "2026-12-24T04:02:59.117Z",
-      "lastAccessedAt": "2026-12-24T05:59:20.909Z",
+      "lastAccessedAt": "2026-12-24T11:07:30.897Z",
       "revision": 1,
       "contentHash": "62394c1353659397b9a8edf172efc4302abc3ba4c9a0471ce683851704fbce03",
       "sizeBytes": 4237,
@@ -1510,7 +1510,7 @@
       ],
       "createdAt": "2026-12-24T04:43:55.000Z",
       "updatedAt": "2026-12-24T04:43:55.000Z",
-      "lastAccessedAt": "2026-12-24T05:59:20.909Z",
+      "lastAccessedAt": "2026-12-24T13:26:40.662Z",
       "revision": 1,
       "contentHash": "119b7d69eed5ebd3f24ce9f06a57ef5c8094329c98f759cc50ee86168a76543c",
       "sizeBytes": 5489,
@@ -1535,7 +1535,7 @@
       ],
       "createdAt": "2026-12-24T05:30:57.333Z",
       "updatedAt": "2026-12-24T05:30:57.333Z",
-      "lastAccessedAt": "2026-12-24T05:59:20.909Z",
+      "lastAccessedAt": "2026-12-24T13:26:40.662Z",
       "revision": 1,
       "contentHash": "82d560f5ffd2d7495a34199ba3032acb07fbfec3777335a3a2310b586ee414ee",
       "sizeBytes": 3358,
@@ -1566,10 +1566,147 @@
       ],
       "createdAt": "2026-12-24T05:59:41.020Z",
       "updatedAt": "2026-12-24T05:59:41.020Z",
-      "lastAccessedAt": "2026-12-24T05:59:41.020Z",
+      "lastAccessedAt": "2026-12-24T13:26:40.662Z",
       "revision": 1,
       "contentHash": "c06e72990d7d858632227cd3d9b8febd5e7e1b60d571e9117444f8f9d36349b9",
       "sizeBytes": 4991,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "63ebe65a-fe25-4fed-99e5-857344a25a37",
+      "title": "绯色密档 v1.4.1：提示词插桩加载故障修复与完整模块烟测",
+      "description": "v1.4.0 的 return__FFV_PROMPT 初始化崩溃根因、v1.4.1 插桩修复、回归与完整模块验证、最终交付哈希及替换要求。",
+      "status": "active",
+      "filename": "v1-4-1-63ebe65a.md",
+      "relativePath": "documents/active/v1-4-1-63ebe65a.md",
+      "sourcePaths": [
+        "plugin-sync/prompt_instrument.js",
+        "plugin-sync/build_enhanced_plugins.js",
+        "plugin-sync/test_prompt_instrument.js",
+        "plugin-sync/verify_v14_release.js",
+        "plugin-sync/build-manifest.json",
+        "plugin-sync/prompt_catalog.json",
+        "plugin-sync/prompt_catalog_status.json",
+        "plugin-sync/prompt_catalog_phone.json",
+        "使用说明-绯色密档.md",
+        "酒馆助手脚本-统一状态栏-NSFW绯色密档版.json",
+        "酒馆助手脚本-瑟瑟小手机-NSFW绯色密档版.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-fa5033ca-8d2b-432c-9e50-e011664195af"
+      ],
+      "createdAt": "2026-12-24T06:17:29.030Z",
+      "updatedAt": "2026-12-24T06:17:29.030Z",
+      "lastAccessedAt": "2026-12-24T11:56:15.308Z",
+      "revision": 1,
+      "contentHash": "a15d184f7cb79f17407219e0f9f92535aca3b75401bdd9f702781b919deaf191",
+      "sizeBytes": 5728,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f2992d63-dd8c-4eb9-93d4-da0f53c908b9",
+      "title": "绯色密档插件版本库：归档结构、恢复证据与校验流程",
+      "description": "记录 2026-12-24 完成的插件版本库归档范围、历史重建证据、遗留限制、后续追加规则及校验器结果。",
+      "status": "active",
+      "filename": "document-f2992d63.md",
+      "relativePath": "documents/active/document-f2992d63.md",
+      "sourcePaths": [
+        "plugin-sync/assemble_archive.js",
+        "plugin-sync/verify_archive.js",
+        "插件版本库/版本索引.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-10f5827b-c413-4e21-9f0c-b9023a880646"
+      ],
+      "createdAt": "2026-12-24T11:07:49.867Z",
+      "updatedAt": "2026-12-24T11:07:49.867Z",
+      "lastAccessedAt": "2026-12-24T12:29:35.213Z",
+      "revision": 1,
+      "contentHash": "822ee57865b54343bcf952d2ff0ce556e7bad42dd5c9c19728face0dc7854e6a",
+      "sizeBytes": 6427,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c645959b-bfb0-4524-86db-2dacdd409da0",
+      "title": "绯色密档 v1.4.2：双端独立入口、档案精简与发布归档",
+      "description": "v1.4.2 的状态栏独立工坊按钮、小手机双 App、档案折叠与欲望进阶图谱、兼容性、验证及归档交付。",
+      "status": "active",
+      "filename": "v1-4-2-c645959b.md",
+      "relativePath": "documents/active/v1-4-2-c645959b.md",
+      "sourcePaths": [
+        "plugin-sync/vault_runtime.js",
+        "plugin-sync/vault_core.js",
+        "plugin-sync/prompt_ui.js",
+        "plugin-sync/make_ledger_v142_preview.js",
+        "plugin-sync/test_vault_runtime.js",
+        "plugin-sync/test_prompt_runtime.js",
+        "plugin-sync/assemble_archive.js",
+        "plugin-sync/verify_archive.js",
+        "plugin-sync/verify_v14_release.js",
+        "plugin-sync/build-manifest.json",
+        "使用说明-绯色密档.md",
+        "插件版本库/版本索引.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2a65e831-4f34-4452-ae87-79f4edc5a516"
+      ],
+      "createdAt": "2026-12-24T11:56:37.558Z",
+      "updatedAt": "2026-12-24T11:56:37.558Z",
+      "lastAccessedAt": "2026-12-24T13:26:40.662Z",
+      "revision": 1,
+      "contentHash": "c388c3f1f1508ca37ab072b1bcd50110e925d22758f4e701dcb9b72bbc9d9119",
+      "sizeBytes": 5744,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "17d27a80-6fe6-4be2-a312-b187f1272707",
+      "title": "绯色密档 v1.4.3：欲望进阶图谱的折叠、女性筛选与同刻印记聚合",
+      "description": "记录 v1.4.3 对绯色档案欲望进阶图谱的数据筛选、时间归组与折叠交互，以及双插件交付、验证边界和归档结果。",
+      "status": "active",
+      "filename": "v1-4-3-17d27a80.md",
+      "relativePath": "documents/active/v1-4-3-17d27a80.md",
+      "sourcePaths": [
+        "plugin-sync/vault_core.js",
+        "使用说明-绯色密档.md",
+        "plugin-sync/assemble_archive.js",
+        "plugin-sync/verify_archive.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c7db2ae8-5066-4f96-8b43-9794836be393"
+      ],
+      "createdAt": "2026-12-24T12:29:54.305Z",
+      "updatedAt": "2026-12-24T12:29:54.305Z",
+      "lastAccessedAt": "2026-12-24T12:29:54.305Z",
+      "revision": 1,
+      "contentHash": "dc63aafe7af391d4d0b3956f685565a4515b2cc760c9feba8187a116433d1dff",
+      "sizeBytes": 4876,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c5e0eec8-f5f2-4c2b-a697-fdfae20d99c3",
+      "title": "绯色密档 v1.4.4：提示词工坊导读体系与发布记录",
+      "description": "v1.4.4 的只读导读元数据、三级分类与关系语义、439 项模板/582 个只读槽、兼容边界及验证归档证据。",
+      "status": "active",
+      "filename": "v1-4-4-c5e0eec8.md",
+      "relativePath": "documents/active/v1-4-4-c5e0eec8.md",
+      "sourcePaths": [
+        "plugin-sync/prompt_guides.js",
+        "plugin-sync/prompt_ui.js",
+        "plugin-sync/make_prompt_preview.js",
+        "plugin-sync/verify_v14_release.js",
+        "plugin-sync/verify_archive.js",
+        "plugin-sync/update_docs_v144.js",
+        "使用说明-绯色密档.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-3b05af46-efc9-4bc4-8bcb-15486f3fbf49"
+      ],
+      "createdAt": "2026-12-24T13:27:00.108Z",
+      "updatedAt": "2026-12-24T13:27:00.108Z",
+      "lastAccessedAt": "2026-12-24T13:27:00.108Z",
+      "revision": 1,
+      "contentHash": "7d48980933031c82db9f4c5551385d9053520e807a7ed161ee1d0bffc02cbeae",
+      "sizeBytes": 4868,
       "memoryBodyIds": []
     }
   ]
