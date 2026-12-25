@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "ea2f0c95b113fc74fbee46e5b57197cf3f6f87ec8d8acee420bc496d03740b4a",
     "payload/runtime/USER.md": "7331df8c07da69c2514bc82273f1e4e2fa47372474c9025c96074f8efd4ac2b2",
     "payload/runtime/MEMORY.md": "6eb968ade706f916270ae064392a812492ebd66e248281afb1e93da94bb2477f",
-    "payload/documents/index.json": "4f42f7da434f7e1b2059b90613b7e76f75d9291ed5d871f0c2aee46b50ae8c04",
+    "payload/documents/index.json": "3492a1f4e82b9efc7dca6d373bd939b7bfbbc035cbab91cd9f5dd00d0cf1f4ad",
     "payload/documents/active/dsh-mnemon-openviking-dsh-23a04d2a.md": "41cf54010ac32ea524e29428d117c784287014647cae21a55f2d8a1ade081f73",
     "payload/documents/active/pptx-markdown-tools-pptx2md-py-fd509833.md": "b595b0bde3a4aab39253a67f90ff64882ef3770884ea5ffac8161801810c777c",
     "payload/documents/active/pptx-8-d5fe1cd2.md": "7a104a139762d92c42331ce970344707b81efd83637ed8ec7e2c3c4869d78993",
@@ -87,6 +87,7 @@
     "payload/documents/active/v1-4-3-1c6b3281.md": "ac9f99625a8be1e9d99c6631070c0f38cb6879f9ae56a07026977beb246f2175",
     "payload/documents/active/v1-4-4-2026-12-25-9a798e31.md": "bdae8e692eb89967d117e95c553f09fba79f542ffd79068c39e1e4429c515e75",
     "payload/documents/active/v1-4-5-2026-12-25-1a94a531.md": "48285240c6107f4a7d14b6d4406ce70f44bf9b9d75eb8620375d4c9c59674f8b",
+    "payload/documents/active/v1-0-0-2026-12-25-154028f9.md": "f88981fcbf6b71ec9fb309c5f70cb0b006a5394f590d2bfb441a72726e1cdabf",
     "payload/data/.dsh-memory-bodies.json": "dc6020b75bab2ed6109193aea9c3427c22d9d2b6edd223c4c8c6cd87ad0c67dd"
   }
 }
