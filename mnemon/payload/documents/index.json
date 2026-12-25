@@ -1510,7 +1510,7 @@
       ],
       "createdAt": "2026-12-24T04:43:55.000Z",
       "updatedAt": "2026-12-24T04:43:55.000Z",
-      "lastAccessedAt": "2026-12-25T04:59:17.786Z",
+      "lastAccessedAt": "2026-12-25T08:25:38.822Z",
       "revision": 1,
       "contentHash": "119b7d69eed5ebd3f24ce9f06a57ef5c8094329c98f759cc50ee86168a76543c",
       "sizeBytes": 5489,
@@ -1566,7 +1566,7 @@
       ],
       "createdAt": "2026-12-24T05:59:41.020Z",
       "updatedAt": "2026-12-24T05:59:41.020Z",
-      "lastAccessedAt": "2026-12-25T06:35:13.200Z",
+      "lastAccessedAt": "2026-12-25T08:25:38.822Z",
       "revision": 1,
       "contentHash": "c06e72990d7d858632227cd3d9b8febd5e7e1b60d571e9117444f8f9d36349b9",
       "sizeBytes": 4991,
@@ -1703,7 +1703,7 @@
       ],
       "createdAt": "2026-12-24T13:27:00.108Z",
       "updatedAt": "2026-12-24T13:27:00.108Z",
-      "lastAccessedAt": "2026-12-25T05:50:50.922Z",
+      "lastAccessedAt": "2026-12-25T08:25:38.822Z",
       "revision": 1,
       "contentHash": "7d48980933031c82db9f4c5551385d9053520e807a7ed161ee1d0bffc02cbeae",
       "sizeBytes": 4868,
@@ -1753,7 +1753,7 @@
       ],
       "createdAt": "2026-12-25T04:59:38.607Z",
       "updatedAt": "2026-12-25T04:59:38.607Z",
-      "lastAccessedAt": "2026-12-25T06:35:13.200Z",
+      "lastAccessedAt": "2026-12-25T08:25:38.822Z",
       "revision": 1,
       "contentHash": "1658acc7e5b5b4d83b410fadc9f400b94630bc29a1ec9671d526e54c4845ef61",
       "sizeBytes": 5653,
@@ -1811,6 +1811,32 @@
       "revision": 1,
       "contentHash": "71b9021b977107e3a8235191d963f1df8c22d720f5fb1ee230ac694fb962e450",
       "sizeBytes": 5154,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9a798e31-a6a2-481b-a703-2c55e873f0e2",
+      "title": "绯色密档双插件 v1.4.4：只读提示词回放重制与发布记录（2026-12-25）",
+      "description": "2026-12-25 傍晚基于 v1.4.3 重制的双插件 v1.4.4：移除旧静态工坊，改为只读回放各自最近一次 generateRaw 请求；含行为边界、测试证据、交付哈希、归档及与旧 v1.4.4／v1.5.0 版本线的区别。",
+      "status": "active",
+      "filename": "v1-4-4-2026-12-25-9a798e31.md",
+      "relativePath": "documents/active/v1-4-4-2026-12-25-9a798e31.md",
+      "sourcePaths": [
+        "plugin-sync/verify_v14_release.js",
+        "plugin-sync/make_prompt_preview.js",
+        "plugin-sync/shot_cdp.js",
+        "使用说明-绯色密档.md",
+        "plugin-sync/archive-docs/更新说明-v1.4.4-只读回放重制.md",
+        "插件版本库/版本索引.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-897ed8d5-f5e3-459b-9f69-bb980cb25bcc"
+      ],
+      "createdAt": "2026-12-25T08:26:17.426Z",
+      "updatedAt": "2026-12-25T08:26:17.426Z",
+      "lastAccessedAt": "2026-12-25T08:26:17.426Z",
+      "revision": 1,
+      "contentHash": "020a7813fff490f9b6cbca97de05496f0a8d00674eacc2d7c67a919ce2a4bb8f",
+      "sizeBytes": 7157,
       "memoryBodyIds": []
     }
   ]
