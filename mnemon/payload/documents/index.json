@@ -1566,7 +1566,7 @@
       ],
       "createdAt": "2026-12-24T05:59:41.020Z",
       "updatedAt": "2026-12-24T05:59:41.020Z",
-      "lastAccessedAt": "2026-12-25T04:59:17.786Z",
+      "lastAccessedAt": "2026-12-25T06:35:13.200Z",
       "revision": 1,
       "contentHash": "c06e72990d7d858632227cd3d9b8febd5e7e1b60d571e9117444f8f9d36349b9",
       "sizeBytes": 4991,
@@ -1703,7 +1703,7 @@
       ],
       "createdAt": "2026-12-24T13:27:00.108Z",
       "updatedAt": "2026-12-24T13:27:00.108Z",
-      "lastAccessedAt": "2026-12-25T04:59:17.786Z",
+      "lastAccessedAt": "2026-12-25T05:50:50.922Z",
       "revision": 1,
       "contentHash": "7d48980933031c82db9f4c5551385d9053520e807a7ed161ee1d0bffc02cbeae",
       "sizeBytes": 4868,
@@ -1722,7 +1722,7 @@
       ],
       "createdAt": "2026-12-25T04:13:33.013Z",
       "updatedAt": "2026-12-25T04:13:33.013Z",
-      "lastAccessedAt": "2026-12-25T04:59:17.786Z",
+      "lastAccessedAt": "2026-12-25T06:35:13.200Z",
       "revision": 1,
       "contentHash": "d4108e3b0c016aeff98fc162b40aea0f4cb3a60c9ae41fd53bcfcf16864106ff",
       "sizeBytes": 5514,
@@ -1753,10 +1753,64 @@
       ],
       "createdAt": "2026-12-25T04:59:38.607Z",
       "updatedAt": "2026-12-25T04:59:38.607Z",
-      "lastAccessedAt": "2026-12-25T04:59:38.607Z",
+      "lastAccessedAt": "2026-12-25T06:35:13.200Z",
       "revision": 1,
       "contentHash": "1658acc7e5b5b4d83b410fadc9f400b94630bc29a1ec9671d526e54c4845ef61",
       "sizeBytes": 5653,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "235670de-e0a9-41a8-9d29-6b2327c2240d",
+      "title": "微信聊天提示词汇编 v1.5.0：提取口径、生成产物与验证",
+      "description": "小手机 v1.5.0 微信聊天提示词的只读提取报告：覆盖分支与动态边界、生成脚本、最终 HTML/Markdown/JSON 产物和本地验证证据。",
+      "status": "active",
+      "filename": "v1-5-0-235670de.md",
+      "relativePath": "documents/active/v1-5-0-235670de.md",
+      "sourcePaths": [
+        "plugin-sync/extract_wechat_prompts.js",
+        "plugin-sync/make_wechat_prompt_atlas.js",
+        "plugin-sync/test_wechat_prompt_atlas.js",
+        "plugin-sync/build/wechat-prompt-atlas-v150.json",
+        "微信聊天提示词汇编-v1.5.0.html",
+        "微信聊天提示词汇编-v1.5.0.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-05012dfa-2b6e-4ae2-aa14-772bae68fa33"
+      ],
+      "createdAt": "2026-12-25T05:51:01.524Z",
+      "updatedAt": "2026-12-25T05:51:01.524Z",
+      "lastAccessedAt": "2026-12-25T06:35:13.200Z",
+      "revision": 1,
+      "contentHash": "a085363ac213cbac930a0e6c35ed1d4476a696d69597e7bfd8a35466923964e6",
+      "sizeBytes": 5226,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1c6b3281-670a-4024-a5f3-f5ea88d43d12",
+      "title": "微信聊天提示词汇编 v1.4.3：原插件层与增强运行层的双路只读提取",
+      "description": "小手机 v1.4.3 微信提示词汇编的归档版提取口径、增强运行层边界、产物路径、校验值与复核方法。",
+      "status": "active",
+      "filename": "v1-4-3-1c6b3281.md",
+      "relativePath": "documents/active/v1-4-3-1c6b3281.md",
+      "sourcePaths": [
+        "plugin-sync/extract_wechat_runtime_v143.js",
+        "plugin-sync/make_wechat_prompt_atlas_v143.js",
+        "plugin-sync/test_wechat_prompt_atlas_v143.js",
+        "plugin-sync/build/wechat-prompt-atlas-v143.json",
+        "plugin-sync/build/wechat-runtime-layer-v143.json",
+        "微信聊天提示词汇编-v1.4.3.html",
+        "微信聊天提示词汇编-v1.4.3.md",
+        "plugin-sync/build/wechat-atlas-v143-runtime.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-0e33da85-5100-4add-9f26-6481fff3841f"
+      ],
+      "createdAt": "2026-12-25T06:35:26.698Z",
+      "updatedAt": "2026-12-25T06:35:26.698Z",
+      "lastAccessedAt": "2026-12-25T06:35:26.698Z",
+      "revision": 1,
+      "contentHash": "71b9021b977107e3a8235191d963f1df8c22d720f5fb1ee230ac694fb962e450",
+      "sizeBytes": 5154,
       "memoryBodyIds": []
     }
   ]
