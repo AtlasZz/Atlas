@@ -1382,7 +1382,7 @@
       ],
       "createdAt": "2026-12-18T02:40:15.408Z",
       "updatedAt": "2026-12-18T02:40:15.408Z",
-      "lastAccessedAt": "2026-12-24T03:19:31.812Z",
+      "lastAccessedAt": "2026-12-25T23:57:23.265Z",
       "revision": 1,
       "contentHash": "2bc1b954bc1b4b8630d1b26fcf8cca21db8c1b7af0cb5df9a5036b532f261516",
       "sizeBytes": 4510,
@@ -1405,7 +1405,7 @@
       ],
       "createdAt": "2026-12-18T03:06:55.156Z",
       "updatedAt": "2026-12-18T03:06:55.156Z",
-      "lastAccessedAt": "2026-12-24T03:19:31.812Z",
+      "lastAccessedAt": "2026-12-25T23:57:23.265Z",
       "revision": 1,
       "contentHash": "f0d93764200d65645965e34213c6aba2c913c69e8bdf3a4f6debfb51b8119ffb",
       "sizeBytes": 3540,
@@ -1424,7 +1424,7 @@
       ],
       "createdAt": "2026-12-18T03:13:06.920Z",
       "updatedAt": "2026-12-18T03:13:06.920Z",
-      "lastAccessedAt": "2026-12-24T05:30:47.851Z",
+      "lastAccessedAt": "2026-12-25T23:31:44.568Z",
       "revision": 1,
       "contentHash": "22e8a5507c50af3b2d5e678c15a0a66e879c7ce2dc1f16d0922ff2b498b4dfad",
       "sizeBytes": 4552,
@@ -1452,7 +1452,7 @@
       ],
       "createdAt": "2026-12-24T03:19:50.864Z",
       "updatedAt": "2026-12-24T03:19:50.864Z",
-      "lastAccessedAt": "2026-12-24T11:07:30.897Z",
+      "lastAccessedAt": "2026-12-25T23:57:23.265Z",
       "revision": 1,
       "contentHash": "cd5e11850a0de1374c67d91690959af6cb4e1053b3a4d7ba3faf3473de83c62a",
       "sizeBytes": 5741,
@@ -1478,7 +1478,7 @@
       ],
       "createdAt": "2026-12-24T04:02:59.117Z",
       "updatedAt": "2026-12-24T04:02:59.117Z",
-      "lastAccessedAt": "2026-12-24T11:07:30.897Z",
+      "lastAccessedAt": "2026-12-25T23:47:31.705Z",
       "revision": 1,
       "contentHash": "62394c1353659397b9a8edf172efc4302abc3ba4c9a0471ce683851704fbce03",
       "sizeBytes": 4237,
@@ -1620,7 +1620,7 @@
       ],
       "createdAt": "2026-12-24T11:07:49.867Z",
       "updatedAt": "2026-12-24T11:07:49.867Z",
-      "lastAccessedAt": "2026-12-24T12:29:35.213Z",
+      "lastAccessedAt": "2026-12-25T23:29:07.595Z",
       "revision": 1,
       "contentHash": "822ee57865b54343bcf952d2ff0ce556e7bad42dd5c9c19728face0dc7854e6a",
       "sizeBytes": 6427,
@@ -1918,6 +1918,27 @@
       "revision": 1,
       "contentHash": "d3803b56dedd5feb13f9d4227cbf9b07480ac36df3ffa70ba4da4185c461e4b2",
       "sizeBytes": 5889,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cd517aaa-2014-4f6c-b769-65f40ca4bc3b",
+      "title": "「瑟瑟台账」标准模板 NSFW 强化方案（20 字段配额，尚未实施）",
+      "description": "针对 18 表／110 字段标准模板的提案：新增 2 表 17 字段、优化 3 个既有字段、世界书与归档联动配置及计数校验；仅方案，未写回模板。",
+      "status": "active",
+      "filename": "nsfw-20-cd517aaa.md",
+      "relativePath": "documents/active/nsfw-20-cd517aaa.md",
+      "sourcePaths": [
+        "瑟瑟台账-模板预设-台账标准模板.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1ff90ff2-0687-425e-8505-1b6bb76ab6c1"
+      ],
+      "createdAt": "2026-12-25T23:31:58.184Z",
+      "updatedAt": "2026-12-25T23:31:58.184Z",
+      "lastAccessedAt": "2026-12-25T23:57:23.265Z",
+      "revision": 1,
+      "contentHash": "7ab88f313fff048e6dfcde6ac7530656825f4d212194c5af6ca69188e5a37cfe",
+      "sizeBytes": 7690,
       "memoryBodyIds": []
     }
   ]

@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "1ecc00981da133a0d559b84e6cd63adc188a851e35924e99cc866b103e78d23f",
     "payload/runtime/USER.md": "7331df8c07da69c2514bc82273f1e4e2fa47372474c9025c96074f8efd4ac2b2",
     "payload/runtime/MEMORY.md": "7e74a4ec02eeda1cc592c286acef8cd6658134daa12aba24537900023b4db6d6",
-    "payload/documents/index.json": "9896b0e025199ab2821ee2622e846f4035f7ef17b4719f0b8e1b479ef9cb17f7",
+    "payload/documents/index.json": "e795cf93509fa19a082c117b29aedf0d698aae2a524f42515406dea61f0fb627",
     "payload/documents/active/dsh-univer-office-desktop-profile-05ff9c79.md": "492906a50ed26064b94b3d69b8255c2c528eb059826ec6d011ac5719f9cf6df5",
     "payload/documents/active/44-ppt-5a6e92dc.md": "1605657e743bd42e6b7dee7f01e1a6942f5bd844132392f6f4df313061082eb7",
     "payload/documents/active/openviking-dsh-mnemon-2026-11-af69aa1c.md": "05368046c7c61226efe2f6a64a8fed01fdeaf8d13130bfaea48edc5adf639612",
@@ -89,6 +89,7 @@
     "payload/documents/active/v1-4-5-2026-12-25-1a94a531.md": "48285240c6107f4a7d14b6d4406ce70f44bf9b9d75eb8620375d4c9c59674f8b",
     "payload/documents/active/v1-0-0-2026-12-25-154028f9.md": "f88981fcbf6b71ec9fb309c5f70cb0b006a5394f590d2bfb441a72726e1cdabf",
     "payload/documents/active/v1-4-6-v1-0-1-2026-12-25-fbdee296.md": "69544fd9aaa2ba73e1add45974b3f314d090787eaa15b3dffab9b8dca9e7ddba",
+    "payload/documents/active/nsfw-20-cd517aaa.md": "21b2c072761e27337d6f97893bc0c68857419385d631a6ce34f6336010e04b43",
     "payload/data/.dsh-memory-bodies.json": "dc6020b75bab2ed6109193aea9c3427c22d9d2b6edd223c4c8c6cd87ad0c67dd"
   }
 }

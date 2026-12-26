@@ -2,7 +2,7 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-25T23:08:26.369Z",
+  "exportedAt": "2026-12-26T00:08:31.546Z",
   "source": {
     "plugin": "dsh-mnemon",
     "pluginVersion": "0.5.71"
@@ -21,9 +21,9 @@
     },
     {
       "component": "documents",
-      "files": 85,
-      "bytes": 584181,
-      "items": 84
+      "files": 86,
+      "bytes": 592867,
+      "items": 85
     },
     {
       "component": "memory-spaces",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-25T23:08:26.369Z",
+    "pushedAt": "2026-12-26T00:08:31.546Z",
     "machine": {
       "id": "344f1caa-c991-4e7f-b271-d235a8a56dc6",
       "label": "ZY-HOME",
