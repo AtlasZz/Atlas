@@ -19,3 +19,5 @@ OA 项目预登记若某联系单位在客户库里没有联系人（联系人�
 DSH 桌面端报「新建会话失败：agent-preset/not-found: Unknown agent preset: X」时，根因是 ~/.dsh/profiles/desktop/cordis.patch.yml 里 agent-preset-registry 的 config.selectedDefault 指向了不存在的预设（defaultId = selectedDefault ?? default，不做校验）。当前发行版只内置 4 个预设：standard / cordis / minimal / ptc（见 app.asar 内 @deepseek-ai/dsh-web-app/presets/*.patch.yml）。修复：删掉 selectedDefault 行（回落到 default: standard）或改成现有 id，然后重启 DSH 让后端重载 profile；也可在设置里重选预设（走 settings.update 即时生效）。该字段由 settings 服务按内存值回写 patch，插件市场操作重写 patch（如 2026-12-03 09:20）会丢自定义 preset 声明但留下 selectedDefault，导致此故障。
 §
 插件每次更新须新建日期子文件夹归档，文件用名称+版本号，并附更新说明与使用说明。
+§
+分渠计划：填表本身已自带剔除台账投影、无需重做；已交付大调查分渠测试版，后续按用户排序。
