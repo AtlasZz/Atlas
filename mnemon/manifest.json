@@ -2,7 +2,7 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-28T07:26:11.239Z",
+  "exportedAt": "2026-12-28T08:26:21.954Z",
   "source": {
     "plugin": "dsh-mnemon",
     "pluginVersion": "0.5.71"
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-28T07:26:11.239Z",
+    "pushedAt": "2026-12-28T08:26:21.954Z",
     "machine": {
       "id": "344f1caa-c991-4e7f-b271-d235a8a56dc6",
       "label": "ZY-HOME",
