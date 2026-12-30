@@ -1753,7 +1753,7 @@
       ],
       "createdAt": "2026-12-25T04:59:38.607Z",
       "updatedAt": "2026-12-25T04:59:38.607Z",
-      "lastAccessedAt": "2026-12-29T11:01:03.960Z",
+      "lastAccessedAt": "2026-12-30T10:10:26.287Z",
       "revision": 1,
       "contentHash": "1658acc7e5b5b4d83b410fadc9f400b94630bc29a1ec9671d526e54c4845ef61",
       "sizeBytes": 5653,
@@ -2384,7 +2384,7 @@
       ],
       "createdAt": "2026-12-29T10:30:28.807Z",
       "updatedAt": "2026-12-29T10:30:28.807Z",
-      "lastAccessedAt": "2026-12-29T10:30:28.807Z",
+      "lastAccessedAt": "2026-12-30T10:10:26.287Z",
       "revision": 1,
       "contentHash": "24ed98b41c4b49c1d20d99070fbdbfdb5f26571415c7be9d60daf6a4534a7096",
       "sizeBytes": 4516,
@@ -2427,7 +2427,7 @@
       ],
       "createdAt": "2026-12-29T10:43:10.993Z",
       "updatedAt": "2026-12-29T10:43:10.993Z",
-      "lastAccessedAt": "2026-12-29T10:43:10.993Z",
+      "lastAccessedAt": "2026-12-30T10:10:26.287Z",
       "revision": 1,
       "contentHash": "decac85e39ab29af4f1185c234323a892fbe538b7b3c7d7883bf6661c06de200",
       "sizeBytes": 6367,
@@ -2452,6 +2452,54 @@
       "revision": 1,
       "contentHash": "c20dcd72e55538abcb26b11ef1c614fa744b4fdd4921df3946464f6a5a0ef2ba",
       "sizeBytes": 3351,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1a66eac6-3b1f-4623-9977-cfe4cd06e16c",
+      "title": "小手机 v1.1.0-pf.2 火山豆包 TTS 3.0 适配现状静态诊断",
+      "description": "记录小手机当前构建对火山豆包语音的配置与请求路径、为何仅填写 Seed TTS 3.0 模型名不能生效，以及官方 3.0 协议差异与后续适配边界。",
+      "status": "active",
+      "filename": "v1-1-0-pf-2-tts-3-0-1a66eac6.md",
+      "relativePath": "documents/active/v1-1-0-pf-2-tts-3-0-1a66eac6.md",
+      "sourcePaths": [
+        "build-src/.tmp/phone-tts-analysis.pretty.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9b9d2bf8-72a1-4306-be68-87faaa76a2db"
+      ],
+      "createdAt": "2026-12-30T09:54:41.253Z",
+      "updatedAt": "2026-12-30T09:54:41.253Z",
+      "lastAccessedAt": "2026-12-30T10:10:26.287Z",
+      "revision": 1,
+      "contentHash": "bf2c5a16bd77c49575a49820c0a521e86534f37a77e5329f5194186232669bd7",
+      "sizeBytes": 4058,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6d75cfce-cbd6-4eb1-9890-3f8e5d9eee4d",
+      "title": "瑟瑟小手机 v1.1.1-beta.1 TTS 3.0 独立测试版：实现、验收与交付",
+      "description": "记录小手机 v1.1.1-beta.1 火山豆包 TTS 3.0 的独立 provider 实现、请求与 JSONL 解码边界、保留项、测试和发布指纹，供后续维护与发布追踪。",
+      "status": "active",
+      "filename": "v1-1-1-beta-1-tts-3-0-6d75cfce.md",
+      "relativePath": "documents/active/v1-1-1-beta-1-tts-3-0-6d75cfce.md",
+      "sourcePaths": [
+        "build-src/build-phone-tts3-v1.1.1-beta.1.mjs",
+        "build-src/tests/phone-tts3-v1.1.1-beta.1.test.mjs",
+        "2026-12-30-v1.1.1-beta.1/构建清单-v1.1.1-beta.1.json",
+        "2026-12-30-v1.1.1-beta.1/使用说明.md",
+        "2026-12-30-v1.1.1-beta.1/验收报告.md",
+        "2026-12-30-v1.1.1-beta.1/瑟瑟小手机-v1.1.1-beta.1-tts3/瑟瑟小手机-v1.1.1-beta.1-tts3.json",
+        "瑟瑟小手机-v1.1.1-beta.1-TTS3测试版-2026-12-30.zip"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a245dba6-67be-426d-aceb-9222ec8fff1a"
+      ],
+      "createdAt": "2026-12-30T10:10:38.217Z",
+      "updatedAt": "2026-12-30T10:10:38.217Z",
+      "lastAccessedAt": "2026-12-30T10:10:38.217Z",
+      "revision": 1,
+      "contentHash": "2b8f1e9bcfe2e0c163e34a1e48ed2c18e27ffcb125f22d3ed717313090dd9f16",
+      "sizeBytes": 6325,
       "memoryBodyIds": []
     }
   ]
