@@ -1753,7 +1753,7 @@
       ],
       "createdAt": "2026-12-25T04:59:38.607Z",
       "updatedAt": "2026-12-25T04:59:38.607Z",
-      "lastAccessedAt": "2026-12-30T10:10:26.287Z",
+      "lastAccessedAt": "2026-12-31T03:42:08.449Z",
       "revision": 1,
       "contentHash": "1658acc7e5b5b4d83b410fadc9f400b94630bc29a1ec9671d526e54c4845ef61",
       "sizeBytes": 5653,
@@ -2300,7 +2300,7 @@
       ],
       "createdAt": "2026-12-29T05:55:50.443Z",
       "updatedAt": "2026-12-29T05:55:50.443Z",
-      "lastAccessedAt": "2026-12-30T11:03:15.564Z",
+      "lastAccessedAt": "2026-12-31T03:42:08.449Z",
       "revision": 1,
       "contentHash": "6e5346a932b0703934f577e7ae2ecc96a13d15f34605057915eb98cad9b8a8f9",
       "sizeBytes": 6511,
@@ -2327,7 +2327,7 @@
       ],
       "createdAt": "2026-12-29T06:36:02.217Z",
       "updatedAt": "2026-12-29T06:36:02.217Z",
-      "lastAccessedAt": "2026-12-29T09:33:30.547Z",
+      "lastAccessedAt": "2026-12-31T03:42:08.449Z",
       "revision": 1,
       "contentHash": "01fc78de97e7dd8c6562349cf650d459188ad36561f578a87ce997d7b487c0f5",
       "sizeBytes": 6595,
@@ -2384,7 +2384,7 @@
       ],
       "createdAt": "2026-12-29T10:30:28.807Z",
       "updatedAt": "2026-12-29T10:30:28.807Z",
-      "lastAccessedAt": "2026-12-30T10:10:26.287Z",
+      "lastAccessedAt": "2026-12-31T03:42:08.449Z",
       "revision": 1,
       "contentHash": "24ed98b41c4b49c1d20d99070fbdbfdb5f26571415c7be9d60daf6a4534a7096",
       "sizeBytes": 4516,
@@ -2500,6 +2500,37 @@
       "revision": 1,
       "contentHash": "2b8f1e9bcfe2e0c163e34a1e48ed2c18e27ffcb125f22d3ed717313090dd9f16",
       "sizeBytes": 6325,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f8e19ce1-e998-441d-b45b-3e7312af2ace",
+      "title": "三插件 AI 功能盘点通俗修订：62 项功能口径、交付与验证",
+      "description": "2026-12-31 完成的三插件 AI 功能盘点通俗版：交付文件、统计口径、关键概念区分、验证与未确认边界。",
+      "status": "active",
+      "filename": "ai-62-f8e19ce1.md",
+      "relativePath": "documents/active/ai-62-f8e19ce1.md",
+      "sourcePaths": [
+        "AI功能盘点-v1.0/通俗修订/成品/功能总表-通俗版.csv",
+        "AI功能盘点-v1.0/通俗修订/成品/功能总表-通俗版.json",
+        "AI功能盘点-v1.0/通俗修订/成品/按使用强度勾选-空白版.csv",
+        "AI功能盘点-v1.0/通俗修订/成品/怎么看这张表.md",
+        "AI功能盘点-v1.0/通俗修订/成品/本次修订说明.md",
+        "AI功能盘点-v1.0/通俗修订/build-plain-table.cjs",
+        "AI功能盘点-v1.0/通俗修订/validate-plain.cjs",
+        "AI功能盘点-v1.0/通俗修订/ledger-plain.json",
+        "AI功能盘点-v1.0/通俗修订/status-plain.json",
+        "AI功能盘点-v1.0/通俗修订/phone-plain.json",
+        "AI功能盘点-v1.0-通俗修订包-2026-12-31.zip"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1b03570c-cceb-44d9-8305-880b213ba945"
+      ],
+      "createdAt": "2026-12-31T03:42:19.089Z",
+      "updatedAt": "2026-12-31T03:42:19.089Z",
+      "lastAccessedAt": "2026-12-31T03:42:19.089Z",
+      "revision": 1,
+      "contentHash": "0f9e324a452784be816f84ffadeb6341d0f29376df1348be78d569a9d525d13b",
+      "sizeBytes": 5611,
       "memoryBodyIds": []
     }
   ]
