@@ -2178,7 +2178,7 @@
       ],
       "createdAt": "2026-12-28T12:59:12.685Z",
       "updatedAt": "2026-12-28T12:59:12.685Z",
-      "lastAccessedAt": "2026-12-29T05:23:28.675Z",
+      "lastAccessedAt": "2026-12-31T23:52:56.007Z",
       "revision": 1,
       "contentHash": "dfca31ecd87caefef06d0c862aaf6c07c8b49e209a724f4ddd72a1311b31c207",
       "sizeBytes": 6107,
@@ -2208,7 +2208,7 @@
       ],
       "createdAt": "2026-12-29T03:40:32.181Z",
       "updatedAt": "2026-12-29T03:40:32.181Z",
-      "lastAccessedAt": "2026-12-31T06:03:09.781Z",
+      "lastAccessedAt": "2026-12-31T23:52:56.007Z",
       "revision": 1,
       "contentHash": "61c0e9ac99bc77a3c3dfa5882969893198ce2bc714abe3fe2ca50d221ec9b9a6",
       "sizeBytes": 7767,
@@ -2269,7 +2269,7 @@
       ],
       "createdAt": "2026-12-29T05:23:47.392Z",
       "updatedAt": "2026-12-29T05:23:47.392Z",
-      "lastAccessedAt": "2026-12-31T06:03:09.781Z",
+      "lastAccessedAt": "2026-12-31T23:52:56.007Z",
       "revision": 1,
       "contentHash": "7554dab1acc972d72106fe8c65a8b7cb38cff8c22fadc2d878a7184599dc682e",
       "sizeBytes": 8437,
@@ -2403,7 +2403,7 @@
       ],
       "createdAt": "2026-12-29T10:41:21.579Z",
       "updatedAt": "2026-12-29T10:41:21.579Z",
-      "lastAccessedAt": "2026-12-31T06:03:09.781Z",
+      "lastAccessedAt": "2026-12-31T23:52:56.007Z",
       "revision": 1,
       "contentHash": "1c92db830a26421c0d3153951944d2c99767c2ad25dc0e59229a39475635a693",
       "sizeBytes": 7545,
@@ -2588,6 +2588,35 @@
       "revision": 1,
       "contentHash": "5f93c218a1fe6303d4164a1d0f32e622922f0406cf703be2d834dd4a7de62098",
       "sizeBytes": 6434,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4703cb6a-8e69-4d0b-8adb-c2e6740a53a8",
+      "title": "统一状态栏 v1.6.0 完整备份/还原交付记录",
+      "description": "2027-01-01 正式版：在归档 v1.5.0 基座前附加独立备份还原运行时，记录包装边界、备份范围与隐私排除、校验回滚机制、测试证据、成品路径与哈希。",
+      "status": "active",
+      "filename": "v1-6-0-4703cb6a.md",
+      "relativePath": "documents/active/v1-6-0-4703cb6a.md",
+      "sourcePaths": [
+        "build-src/status-backup-v1.6.0.js",
+        "build-src/build-status-v1.6.0.mjs",
+        "build-src/tests/status-backup-v1.6.0.test.mjs",
+        "build-src/tests/status-backup-ui-v1.6.0.test.mjs",
+        "2027-01-01-v1.6.0/统一状态栏-v1.6.0/统一状态栏-v1.6.0.json",
+        "2027-01-01-v1.6.0/构建清单-v1.6.0.json",
+        "2027-01-01-v1.6.0/使用说明-v1.6.0.md",
+        "2027-01-01-v1.6.0/验收报告-v1.6.0.md",
+        "2027-01-01-v1.6.0/验收记录/backup-ui-chrome.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-0a742ffd-9545-4f59-ae99-be652df1e577"
+      ],
+      "createdAt": "2026-12-31T23:53:05.310Z",
+      "updatedAt": "2026-12-31T23:53:05.310Z",
+      "lastAccessedAt": "2026-12-31T23:53:05.310Z",
+      "revision": 1,
+      "contentHash": "41ab3564b33c9f42885fc7624d57310259e05031ee80867079d10e3f5d6d412f",
+      "sizeBytes": 6165,
       "memoryBodyIds": []
     }
   ]
